@@ -1,0 +1,1 @@
+brat(X,Y) :- rodzic(Z,X), rodzic(Z,Y), mezczyzna(X), X \= Y.
